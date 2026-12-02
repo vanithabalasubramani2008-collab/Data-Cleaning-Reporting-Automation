@@ -1,0 +1,287 @@
+Order ID,Order Date,Ship Date,Customer ID,Customer Name,City,State,Region,Segment,Product ID,Product Name,Category,Sub-Category,Quantity,Unit Price (INR),Discount %,Gross Sales (INR),Discount Amount (INR),Revenue (INR),Cost (INR),Profit (INR),Payment Mode
+ORD1124,2025-01-02,2025-01-07,C002,BlueSky Solutions,Jaipur,Rajasthan,North,Corporate,P012,Notebook Pack,Office Supplies,Paper,1,249.0,0.1,249.0,24.9,224.1,95,129.1,UPI
+ORD1124,2025-01-02,2025-01-06,C002,BlueSky Solutions,Jaipur,Rajasthan,North,Corporate,P015,Printer Paper Box,Office Supplies,Paper,3,699.0,0.1,2097.0,209.7,1887.3,1230,657.3,UPI
+ORD1027,2025-01-05,2025-01-09,C013,PixelPoint,Kolkata,West Bengal,East,Corporate,P010,Denim Jeans,Clothing,Apparel,4,1499.0,0.15,5996.0,899.4,5096.6,3120,1976.6,Cash
+ORD1027,2025-01-05,2025-01-06,C013,PixelPoint,Kolkata,West Bengal,East,Corporate,P007,Study Desk,Furniture,Desks,1,8999.0,0.05,8999.0,449.95,8549.05,6100,2449.05,Cash
+ORD1027,2025-01-05,2025-01-08,C013,PixelPoint,Kolkata,West Bengal,East,Corporate,P001,Wireless Mouse,Electronics,Accessories,4,799.0,0.1,3196.0,319.6,2876.4,1560,1316.4,Cash
+ORD1080,2025-01-06,2025-01-09,C006,UrbanNest,Pune,Maharashtra,West,Consumer,P014,Desk Organizer,Office Supplies,Storage,1,499.0,0.1,499.0,49.9,449.1,210,239.1,UPI
+ORD1080,2025-01-06,2025-01-11,C006,UrbanNest,Pune,Maharashtra,West,Consumer,P009,Cotton T-Shirt,Clothing,Apparel,2,599.0,0.0,1198.0,0.0,1198.0,520,678.0,UPI
+ORD1014,2025-01-09,2025-01-10,C002,BlueSky Solutions,Chennai,Tamil Nadu,South,Consumer,P003,Laptop Stand,Electronics,Accessories,1,1234.05,0.05,1234.05,61.7,1172.35,690,482.35,Credit Card
+ORD1014,2025-01-09,2025-01-14,C002,BlueSky Solutions,Chennai,Tamil Nadu,South,Consumer,P004,Smart Watch,Electronics,Wearables,3,3499.0,0.1,10497.0,1049.7,9447.3,6600,2847.3,Credit Card
+ORD1060,2025-01-09,2025-01-15,C001,Aarav Retail,Delhi,Delhi,North,Consumer,P007,Study Desk,Furniture,Desks,4,8999.0,0.0,35996.0,0.0,35996.0,24400,11596.0,Debit Card
+ORD1071,2025-01-10,2025-01-15,C004,Northstar Traders,Jaipur,Rajasthan,North,Small Business,P009,Cotton T-Shirt,Clothing,Apparel,3,599.0,0.05,1797.0,89.85,1707.15,780,927.15,Credit Card
+ORD1023,2025-01-12,2025-01-15,C006,UrbanNest,Mumbai,Maharashtra,West,Consumer,P001,Wireless Mouse,Electronics,Accessories,3,759.05,0.0,2277.15,0.0,2277.15,1170,1107.15,Credit Card
+ORD1023,2025-01-12,2025-01-17,C006,UrbanNest,Mumbai,Maharashtra,West,Consumer,P007,Study Desk,Furniture,Desks,2,8999.0,0.2,17998.0,3599.6,14398.4,12200,2198.4,Credit Card
+ORD1023,2025-01-12,2025-01-14,C006,UrbanNest,Mumbai,Maharashtra,West,Consumer,P003,Laptop Stand,Electronics,Accessories,1,1299.0,0.0,1299.0,0.0,1299.0,690,609.0,Credit Card
+ORD1065,2025-01-14,2025-01-19,C011,MetroHub,Kochi,Kerala,South,Consumer,P014,Desk Organizer,Office Supplies,Storage,3,523.95,0.1,1571.85,157.19,1414.66,630,784.66,Debit Card
+ORD1065,2025-01-14,2025-01-18,C011,MetroHub,Kochi,Kerala,South,Consumer,P002,Bluetooth Headphones,Electronics,Audio,2,1899.05,0.0,3798.1,0.0,3798.1,2240,1558.1,Debit Card
+ORD1065,2025-01-14,2025-01-16,C011,MetroHub,Kochi,Kerala,South,Consumer,P013,Gel Pen Set,Office Supplies,Writing,4,149.0,0.05,596.0,29.8,566.2,192,374.2,Debit Card
+ORD1073,2025-01-18,2025-01-23,C010,Ananya Collections,Chennai,Tamil Nadu,South,Consumer,P011,Running Shoes,Clothing,Footwear,4,2799.0,0.05,11196.0,559.8,10636.2,6320,4316.2,Credit Card
+ORD1073,2025-01-18,2025-01-24,C010,Ananya Collections,Chennai,Tamil Nadu,South,Consumer,P003,Laptop Stand,Electronics,Accessories,4,1234.05,0.05,4936.2,246.81,4689.39,2760,1929.39,Credit Card
+ORD1085,2025-01-20,2025-01-23,C003,Meera Stores,Kochi,Kerala,South,Consumer,P008,Bookshelf,Furniture,Storage,2,5034.05,0.05,10068.1,503.41,9564.69,6900,2664.69,UPI
+ORD1085,2025-01-20,2025-01-23,C003,Meera Stores,Kochi,Kerala,South,Consumer,P015,Printer Paper Box,Office Supplies,Paper,1,699.0,0.1,699.0,69.9,629.1,410,219.1,UPI
+ORD1112,2025-01-21,2025-01-24,C008,GreenLeaf Mart,Kolkata,West Bengal,East,Consumer,P008,Bookshelf,Furniture,Storage,3,5563.95,0.05,16691.85,834.59,15857.26,10350,5507.26,UPI
+ORD1021,2025-01-28,2025-02-02,C010,Ananya Collections,Pune,Maharashtra,West,Small Business,P015,Printer Paper Box,Office Supplies,Paper,4,733.95,0.15,2935.8,440.37,2495.43,1640,855.43,Debit Card
+ORD1021,2025-01-28,2025-01-31,C010,Ananya Collections,Pune,Maharashtra,West,Small Business,P001,Wireless Mouse,Electronics,Accessories,1,838.95,0.2,838.95,167.79,671.16,390,281.16,Debit Card
+ORD1054,2025-02-05,2025-02-11,C002,BlueSky Solutions,Bengaluru,Karnataka,South,Corporate,P013,Gel Pen Set,Office Supplies,Writing,1,149.0,0.05,149.0,7.45,141.55,48,93.55,UPI
+ORD1054,2025-02-05,2025-02-08,C002,BlueSky Solutions,Bengaluru,Karnataka,South,Corporate,P008,Bookshelf,Furniture,Storage,1,5563.95,0.1,5563.95,556.39,5007.56,3450,1557.56,UPI
+ORD1054,2025-02-05,2025-02-09,C002,BlueSky Solutions,Bengaluru,Karnataka,South,Corporate,P002,Bluetooth Headphones,Electronics,Audio,3,1999.0,0.05,5997.0,299.85,5697.15,3360,2337.15,UPI
+ORD1136,2025-02-05,2025-02-07,C003,Meera Stores,Kolkata,West Bengal,East,Corporate,P008,Bookshelf,Furniture,Storage,3,5563.95,0.05,16691.85,834.59,15857.26,10350,5507.26,UPI
+ORD1090,2025-02-08,2025-02-12,C010,Ananya Collections,Bhubaneswar,Odisha,East,Consumer,P008,Bookshelf,Furniture,Storage,2,5563.95,0.1,11127.9,1112.79,10015.11,6900,3115.11,UPI
+ORD1090,2025-02-08,2025-02-14,C010,Ananya Collections,Bhubaneswar,Odisha,East,Consumer,P003,Laptop Stand,Electronics,Accessories,3,1234.05,0.1,3702.15,370.22,3331.93,2070,1261.93,UPI
+ORD1035,2025-02-15,2025-02-16,C006,UrbanNest,Chennai,Tamil Nadu,South,Small Business,P007,Study Desk,Furniture,Desks,2,9448.95,0.1,18897.9,1889.79,17008.11,12200,4808.11,UPI
+ORD1035,2025-02-15,2025-02-16,C006,UrbanNest,Chennai,Tamil Nadu,South,Small Business,P015,Printer Paper Box,Office Supplies,Paper,1,664.05,0.15,664.05,99.61,564.44,410,154.44,UPI
+ORD1121,2025-02-15,2025-02-19,C014,Sunrise Supplies,Kolkata,West Bengal,East,Consumer,P002,Bluetooth Headphones,Electronics,Audio,2,1999.0,0.0,3998.0,0.0,3998.0,2240,1758.0,UPI
+ORD1121,2025-02-15,2025-02-16,C014,Sunrise Supplies,Kolkata,West Bengal,East,Consumer,P011,Running Shoes,Clothing,Footwear,2,2938.95,0.0,5877.9,0.0,5877.9,3160,2717.9,UPI
+ORD1053,2025-02-22,2025-02-28,C009,Sapphire Systems,Coimbatore,Tamil Nadu,South,Consumer,P015,Printer Paper Box,Office Supplies,Paper,3,699.0,0.2,2097.0,419.4,1677.6,1230,447.6,Net Banking
+ORD1011,2025-02-25,2025-03-02,C005,Kavin Enterprises,Bhubaneswar,Odisha,East,Corporate,P004,Smart Watch,Electronics,Wearables,1,3673.95,0.0,3673.95,0.0,3673.95,2200,1473.95,UPI
+ORD1029,2025-03-15,2025-03-17,C012,CedarWorks,Chennai,Tamil Nadu,South,Consumer,P010,Denim Jeans,Clothing,Apparel,4,1424.05,0.1,5696.2,569.62,5126.58,3120,2006.58,UPI
+ORD1029,2025-03-15,2025-03-16,C012,CedarWorks,Chennai,Tamil Nadu,South,Consumer,P005,USB-C Hub,Electronics,Accessories,1,1599.0,0.1,1599.0,159.9,1439.1,870,569.1,UPI
+ORD1029,2025-03-15,2025-03-16,C012,CedarWorks,Chennai,Tamil Nadu,South,Consumer,P009,Cotton T-Shirt,Clothing,Apparel,1,569.05,0.05,569.05,28.45,540.6,260,280.6,UPI
+ORD1102,2025-03-15,2025-03-16,C006,UrbanNest,Hyderabad,Telangana,South,Consumer,P015,Printer Paper Box,Office Supplies,Paper,3,664.05,0.05,1992.15,99.61,1892.54,1230,662.54,Net Banking
+ORD1113,2025-03-22,2025-03-27,C003,Meera Stores,Coimbatore,Tamil Nadu,South,Corporate,P005,USB-C Hub,Electronics,Accessories,4,1599.0,0.0,6396.0,0.0,6396.0,3480,2916.0,UPI
+ORD1113,2025-03-22,2025-03-23,C003,Meera Stores,Coimbatore,Tamil Nadu,South,Corporate,P012,Notebook Pack,Office Supplies,Paper,3,236.55,0.1,709.65,70.97,638.68,285,353.68,UPI
+ORD1068,2025-03-25,2025-03-29,C008,GreenLeaf Mart,Hyderabad,Telangana,South,Consumer,P014,Desk Organizer,Office Supplies,Storage,4,523.95,0.1,2095.8,209.58,1886.22,840,1046.22,Debit Card
+ORD1057,2025-04-05,2025-04-11,C010,Ananya Collections,Bhubaneswar,Odisha,East,Consumer,P012,Notebook Pack,Office Supplies,Paper,3,236.55,0.1,709.65,70.97,638.68,285,353.68,UPI
+ORD1036,2025-04-10,2025-04-11,C014,Sunrise Supplies,Coimbatore,Tamil Nadu,South,Small Business,P006,Office Chair,Furniture,Chairs,1,6499.0,0.0,6499.0,0.0,6499.0,4300,2199.0,UPI
+ORD1079,2025-04-17,2025-04-21,C002,BlueSky Solutions,Coimbatore,Tamil Nadu,South,Corporate,P013,Gel Pen Set,Office Supplies,Writing,4,156.45,0.05,625.8,31.29,594.51,192,402.51,Net Banking
+ORD1079,2025-04-17,2025-04-18,C002,BlueSky Solutions,Coimbatore,Tamil Nadu,South,Corporate,P007,Study Desk,Furniture,Desks,1,8999.0,0.0,8999.0,0.0,8999.0,6100,2899.0,Net Banking
+ORD1137,2025-04-19,2025-04-22,C010,Ananya Collections,Kochi,Kerala,South,Consumer,P003,Laptop Stand,Electronics,Accessories,1,1234.05,0.05,1234.05,61.7,1172.35,690,482.35,Debit Card
+ORD1137,2025-04-19,2025-04-24,C010,Ananya Collections,Kochi,Kerala,South,Consumer,P007,Study Desk,Furniture,Desks,4,8549.05,0.0,34196.2,0.0,34196.2,24400,9796.2,Debit Card
+ORD1086,2025-04-25,2025-04-29,C001,Aarav Retail,Mumbai,Maharashtra,West,Consumer,P004,Smart Watch,Electronics,Wearables,4,3499.0,0.0,13996.0,0.0,13996.0,8800,5196.0,Credit Card
+ORD1086,2025-04-25,2025-05-01,C001,Aarav Retail,Mumbai,Maharashtra,West,Consumer,P011,Running Shoes,Clothing,Footwear,3,2799.0,0.0,8397.0,0.0,8397.0,4740,3657.0,Credit Card
+ORD1118,2025-04-26,2025-04-30,C003,Meera Stores,Hyderabad,Telangana,South,Small Business,P003,Laptop Stand,Electronics,Accessories,4,1299.0,0.05,5196.0,259.8,4936.2,2760,2176.2,UPI
+ORD1118,2025-04-26,2025-05-01,C003,Meera Stores,Hyderabad,Telangana,South,Small Business,P008,Bookshelf,Furniture,Storage,1,5034.05,0.05,5034.05,251.7,4782.35,3450,1332.35,UPI
+ORD1092,2025-04-27,2025-05-01,C007,BrightPath Office,Kochi,Kerala,South,Consumer,P007,Study Desk,Furniture,Desks,3,8999.0,0.15,26997.0,4049.55,22947.45,18300,4647.45,Net Banking
+ORD1059,2025-04-29,2025-05-03,C013,PixelPoint,Kochi,Kerala,South,Small Business,P009,Cotton T-Shirt,Clothing,Apparel,3,599.0,0.1,1797.0,179.7,1617.3,780,837.3,UPI
+ORD1059,2025-04-29,2025-05-02,C013,PixelPoint,Kochi,Kerala,South,Small Business,P005,USB-C Hub,Electronics,Accessories,3,1678.95,0.15,5036.85,755.53,4281.32,2610,1671.32,UPI
+ORD1059,2025-04-29,2025-05-01,C013,PixelPoint,Kochi,Kerala,South,Small Business,P006,Office Chair,Furniture,Chairs,3,6174.05,0.2,18522.15,3704.43,14817.72,12900,1917.72,UPI
+ORD1050,2025-04-30,2025-05-03,C012,CedarWorks,Bhubaneswar,Odisha,East,Consumer,P014,Desk Organizer,Office Supplies,Storage,3,523.95,0.1,1571.85,157.19,1414.66,630,784.66,UPI
+ORD1050,2025-04-30,2025-05-05,C012,CedarWorks,Bhubaneswar,Odisha,East,Consumer,P009,Cotton T-Shirt,Clothing,Apparel,1,569.05,0.1,569.05,56.91,512.14,260,252.14,UPI
+ORD1037,2025-05-02,2025-05-04,C012,CedarWorks,Kochi,Kerala,South,Corporate,P005,USB-C Hub,Electronics,Accessories,4,1599.0,0.15,6396.0,959.4,5436.6,3480,1956.6,UPI
+ORD1103,2025-05-04,2025-05-05,C006,UrbanNest,Hyderabad,Telangana,South,Small Business,P003,Laptop Stand,Electronics,Accessories,2,1299.0,0.0,2598.0,0.0,2598.0,1380,1218.0,UPI
+ORD1103,2025-05-04,2025-05-08,C006,UrbanNest,Hyderabad,Telangana,South,Small Business,P015,Printer Paper Box,Office Supplies,Paper,1,664.05,0.15,664.05,99.61,564.44,410,154.44,UPI
+ORD1006,2025-05-05,2025-05-10,C009,Sapphire Systems,Jaipur,Rajasthan,North,Consumer,P010,Denim Jeans,Clothing,Apparel,1,1424.05,0.0,1424.05,0.0,1424.05,780,644.05,Net Banking
+ORD1006,2025-05-05,2025-05-06,C009,Sapphire Systems,Jaipur,Rajasthan,North,Consumer,P015,Printer Paper Box,Office Supplies,Paper,2,664.05,0.1,1328.1,132.81,1195.29,820,375.29,Net Banking
+ORD1138,2025-05-06,2025-05-10,C001,Aarav Retail,Bengaluru,Karnataka,South,Consumer,P008,Bookshelf,Furniture,Storage,4,5563.95,0.05,22255.8,1112.79,21143.01,13800,7343.01,Net Banking
+ORD1138,2025-05-06,2025-05-10,C001,Aarav Retail,Bengaluru,Karnataka,South,Consumer,P007,Study Desk,Furniture,Desks,1,9448.95,0.1,9448.95,944.9,8504.05,6100,2404.05,Net Banking
+ORD1107,2025-05-12,2025-05-14,C007,BrightPath Office,Bhubaneswar,Odisha,East,Consumer,P006,Office Chair,Furniture,Chairs,2,6174.05,0.05,12348.1,617.41,11730.69,8600,3130.69,Debit Card
+ORD1107,2025-05-12,2025-05-17,C007,BrightPath Office,Bhubaneswar,Odisha,East,Consumer,P004,Smart Watch,Electronics,Wearables,2,3499.0,0.15,6998.0,1049.7,5948.3,4400,1548.3,Debit Card
+ORD1064,2025-05-15,2025-05-17,C013,PixelPoint,Mumbai,Maharashtra,West,Corporate,P005,USB-C Hub,Electronics,Accessories,4,1599.0,0.05,6396.0,319.8,6076.2,3480,2596.2,Cash
+ORD1064,2025-05-15,2025-05-21,C013,PixelPoint,Mumbai,Maharashtra,West,Corporate,P002,Bluetooth Headphones,Electronics,Audio,3,1999.0,0.1,5997.0,599.7,5397.3,3360,2037.3,Cash
+ORD1028,2025-05-16,2025-05-20,C007,BrightPath Office,Kolkata,West Bengal,East,Corporate,P004,Smart Watch,Electronics,Wearables,3,3499.0,0.0,10497.0,0.0,10497.0,6600,3897.0,UPI
+ORD1028,2025-05-16,2025-05-21,C007,BrightPath Office,Kolkata,West Bengal,East,Corporate,P003,Laptop Stand,Electronics,Accessories,3,1299.0,0.05,3897.0,194.85,3702.15,2070,1632.15,UPI
+ORD1017,2025-05-17,2025-05-19,C010,Ananya Collections,Pune,Maharashtra,West,Consumer,P008,Bookshelf,Furniture,Storage,4,5034.05,0.0,20136.2,0.0,20136.2,13800,6336.2,UPI
+ORD1022,2025-05-20,2025-05-24,C008,GreenLeaf Mart,Delhi,Delhi,North,Consumer,P015,Printer Paper Box,Office Supplies,Paper,4,699.0,0.15,2796.0,419.4,2376.6,1640,736.6,Net Banking
+ORD1022,2025-05-20,2025-05-22,C008,GreenLeaf Mart,Delhi,Delhi,North,Consumer,P008,Bookshelf,Furniture,Storage,4,5299.0,0.1,21196.0,2119.6,19076.4,13800,5276.4,Net Banking
+ORD1094,2025-05-22,2025-05-26,C008,GreenLeaf Mart,Coimbatore,Tamil Nadu,South,Consumer,P008,Bookshelf,Furniture,Storage,4,5299.0,0.0,21196.0,0.0,21196.0,13800,7396.0,Credit Card
+ORD1094,2025-05-22,2025-05-26,C008,GreenLeaf Mart,Coimbatore,Tamil Nadu,South,Consumer,P015,Printer Paper Box,Office Supplies,Paper,1,733.95,0.1,733.95,73.4,660.55,410,250.55,Credit Card
+ORD1148,2025-05-26,2025-06-01,C006,UrbanNest,Bhubaneswar,Odisha,East,Consumer,P001,Wireless Mouse,Electronics,Accessories,2,838.95,0.0,1677.9,0.0,1677.9,780,897.9,Debit Card
+ORD1070,2025-05-29,2025-06-01,C013,PixelPoint,Ahmedabad,Gujarat,West,Corporate,P014,Desk Organizer,Office Supplies,Storage,3,474.05,0.0,1422.15,0.0,1422.15,630,792.15,Debit Card
+ORD1045,2025-06-15,2025-06-20,C001,Aarav Retail,Hyderabad,Telangana,South,Consumer,P011,Running Shoes,Clothing,Footwear,2,2659.05,0.1,5318.1,531.81,4786.29,3160,1626.29,Net Banking
+ORD1074,2025-06-20,2025-06-22,C012,CedarWorks,Bengaluru,Karnataka,South,Corporate,P015,Printer Paper Box,Office Supplies,Paper,2,699.0,0.0,1398.0,0.0,1398.0,820,578.0,Net Banking
+ORD1074,2025-06-20,2025-06-21,C012,CedarWorks,Bengaluru,Karnataka,South,Corporate,P008,Bookshelf,Furniture,Storage,4,5563.95,0.05,22255.8,1112.79,21143.01,13800,7343.01,Net Banking
+ORD1104,2025-06-22,2025-06-24,C003,Meera Stores,Delhi,Delhi,North,Consumer,P015,Printer Paper Box,Office Supplies,Paper,3,664.05,0.0,1992.15,0.0,1992.15,1230,762.15,Debit Card
+ORD1104,2025-06-22,2025-06-28,C003,Meera Stores,Delhi,Delhi,North,Consumer,P004,Smart Watch,Electronics,Wearables,4,3673.95,0.0,14695.8,0.0,14695.8,8800,5895.8,Debit Card
+ORD1002,2025-06-25,2025-06-30,C004,Northstar Traders,Coimbatore,Tamil Nadu,South,Consumer,P013,Gel Pen Set,Office Supplies,Writing,1,149.0,0.05,149.0,7.45,141.55,48,93.55,UPI
+ORD1095,2025-06-30,2025-07-06,C010,Ananya Collections,Pune,Maharashtra,West,Corporate,P015,Printer Paper Box,Office Supplies,Paper,1,699.0,0.15,699.0,104.85,594.15,410,184.15,Credit Card
+ORD1095,2025-06-30,2025-07-06,C010,Ananya Collections,Pune,Maharashtra,West,Corporate,P007,Study Desk,Furniture,Desks,2,8999.0,0.05,17998.0,899.9,17098.1,12200,4898.1,Credit Card
+ORD1042,2025-07-01,2025-07-02,C011,MetroHub,Bengaluru,Karnataka,South,Small Business,P009,Cotton T-Shirt,Clothing,Apparel,1,599.0,0.1,599.0,59.9,539.1,260,279.1,Net Banking
+ORD1091,2025-07-01,2025-07-02,C013,PixelPoint,Bengaluru,Karnataka,South,Corporate,P007,Study Desk,Furniture,Desks,1,8999.0,0.15,8999.0,1349.85,7649.15,6100,1549.15,Debit Card
+ORD1033,2025-07-07,2025-07-12,C010,Ananya Collections,Coimbatore,Tamil Nadu,South,Corporate,P009,Cotton T-Shirt,Clothing,Apparel,4,628.95,0.05,2515.8,125.79,2390.01,1040,1350.01,UPI
+ORD1033,2025-07-07,2025-07-10,C010,Ananya Collections,Coimbatore,Tamil Nadu,South,Corporate,P005,USB-C Hub,Electronics,Accessories,4,1678.95,0.0,6715.8,0.0,6715.8,3480,3235.8,UPI
+ORD1144,2025-07-17,2025-07-23,C006,UrbanNest,Mumbai,Maharashtra,West,Corporate,P009,Cotton T-Shirt,Clothing,Apparel,4,599.0,0.2,2396.0,479.2,1916.8,1040,876.8,Net Banking
+ORD1144,2025-07-17,2025-07-23,C006,UrbanNest,Mumbai,Maharashtra,West,Corporate,P001,Wireless Mouse,Electronics,Accessories,3,799.0,0.05,2397.0,119.85,2277.15,1170,1107.15,Net Banking
+ORD1024,2025-07-31,2025-08-03,C004,Northstar Traders,Bengaluru,Karnataka,South,Corporate,P014,Desk Organizer,Office Supplies,Storage,2,499.0,0.1,998.0,99.8,898.2,420,478.2,UPI
+ORD1024,2025-07-31,2025-08-03,C004,Northstar Traders,Bengaluru,Karnataka,South,Corporate,P007,Study Desk,Furniture,Desks,1,8999.0,0.15,8999.0,1349.85,7649.15,6100,1549.15,UPI
+ORD1048,2025-08-08,2025-08-09,C010,Ananya Collections,Hyderabad,Telangana,South,Small Business,P012,Notebook Pack,Office Supplies,Paper,2,249.0,0.15,498.0,74.7,423.3,190,233.3,UPI
+ORD1048,2025-08-08,2025-08-09,C010,Ananya Collections,Hyderabad,Telangana,South,Small Business,P004,Smart Watch,Electronics,Wearables,2,3499.0,0.1,6998.0,699.8,6298.2,4400,1898.2,UPI
+ORD1048,2025-08-08,2025-08-10,C010,Ananya Collections,Hyderabad,Telangana,South,Small Business,P010,Denim Jeans,Clothing,Apparel,4,1573.95,0.1,6295.8,629.58,5666.22,3120,2546.22,UPI
+ORD1020,2025-08-09,2025-08-12,C002,BlueSky Solutions,Pune,Maharashtra,West,Consumer,P012,Notebook Pack,Office Supplies,Paper,1,236.55,0.15,236.55,35.48,201.07,95,106.07,Cash
+ORD1008,2025-08-12,2025-08-16,C003,Meera Stores,Ahmedabad,Gujarat,West,Corporate,P001,Wireless Mouse,Electronics,Accessories,3,838.95,0.1,2516.85,251.69,2265.16,1170,1095.16,Credit Card
+ORD1008,2025-08-12,2025-08-14,C003,Meera Stores,Ahmedabad,Gujarat,West,Corporate,P006,Office Chair,Furniture,Chairs,3,6499.0,0.1,19497.0,1949.7,17547.3,12900,4647.3,Credit Card
+ORD1008,2025-08-12,2025-08-17,C003,Meera Stores,Ahmedabad,Gujarat,West,Corporate,P010,Denim Jeans,Clothing,Apparel,4,1573.95,0.05,6295.8,314.79,5981.01,3120,2861.01,Credit Card
+ORD1010,2025-08-18,2025-08-19,C004,Northstar Traders,Pune,Maharashtra,West,Consumer,P010,Denim Jeans,Clothing,Apparel,4,1424.05,0.15,5696.2,854.43,4841.77,3120,1721.77,Net Banking
+ORD1010,2025-08-18,2025-08-20,C004,Northstar Traders,Pune,Maharashtra,West,Consumer,P005,USB-C Hub,Electronics,Accessories,4,1599.0,0.1,6396.0,639.6,5756.4,3480,2276.4,Net Banking
+ORD1142,2025-08-21,2025-08-27,C005,Kavin Enterprises,Chennai,Tamil Nadu,South,Corporate,P002,Bluetooth Headphones,Electronics,Audio,1,2098.95,0.0,2098.95,0.0,2098.95,1120,978.95,Cash
+ORD1142,2025-08-21,2025-08-27,C005,Kavin Enterprises,Chennai,Tamil Nadu,South,Corporate,P004,Smart Watch,Electronics,Wearables,1,3499.0,0.05,3499.0,174.95,3324.05,2200,1124.05,Cash
+ORD1142,2025-08-21,2025-08-22,C005,Kavin Enterprises,Chennai,Tamil Nadu,South,Corporate,P010,Denim Jeans,Clothing,Apparel,2,1424.05,0.2,2848.1,569.62,2278.48,1560,718.48,Cash
+ORD1034,2025-08-22,2025-08-23,C007,BrightPath Office,Jaipur,Rajasthan,North,Consumer,P002,Bluetooth Headphones,Electronics,Audio,3,1899.05,0.05,5697.15,284.86,5412.29,3360,2052.29,Cash
+ORD1081,2025-08-29,2025-09-01,C004,Northstar Traders,Mumbai,Maharashtra,West,Consumer,P007,Study Desk,Furniture,Desks,1,8999.0,0.05,8999.0,449.95,8549.05,6100,2449.05,Net Banking
+ORD1081,2025-08-29,2025-09-03,C004,Northstar Traders,Mumbai,Maharashtra,West,Consumer,P011,Running Shoes,Clothing,Footwear,1,2799.0,0.2,2799.0,559.8,2239.2,1580,659.2,Net Banking
+ORD1015,2025-08-30,2025-09-03,C006,UrbanNest,Kochi,Kerala,South,Small Business,P012,Notebook Pack,Office Supplies,Paper,2,261.45,0.1,522.9,52.29,470.61,190,280.61,Debit Card
+ORD1015,2025-08-30,2025-09-04,C006,UrbanNest,Kochi,Kerala,South,Small Business,P011,Running Shoes,Clothing,Footwear,2,2799.0,0.05,5598.0,279.9,5318.1,3160,2158.1,Debit Card
+ORD1052,2025-08-31,2025-09-04,C010,Ananya Collections,Bhubaneswar,Odisha,East,Consumer,P013,Gel Pen Set,Office Supplies,Writing,1,156.45,0.1,156.45,15.64,140.81,48,92.81,Net Banking
+ORD1052,2025-08-31,2025-09-05,C010,Ananya Collections,Bhubaneswar,Odisha,East,Consumer,P001,Wireless Mouse,Electronics,Accessories,2,759.05,0.05,1518.1,75.91,1442.19,780,662.19,Net Banking
+ORD1120,2025-08-31,2025-09-05,C001,Aarav Retail,Hyderabad,Telangana,South,Consumer,P015,Printer Paper Box,Office Supplies,Paper,3,699.0,0.1,2097.0,209.7,1887.3,1230,657.3,UPI
+ORD1120,2025-08-31,2025-09-05,C001,Aarav Retail,Hyderabad,Telangana,South,Consumer,P014,Desk Organizer,Office Supplies,Storage,3,499.0,0.05,1497.0,74.85,1422.15,630,792.15,UPI
+ORD1030,2025-09-02,2025-09-06,C001,Aarav Retail,Chennai,Tamil Nadu,South,Consumer,P014,Desk Organizer,Office Supplies,Storage,3,523.95,0.1,1571.85,157.19,1414.66,630,784.66,UPI
+ORD1030,2025-09-02,2025-09-05,C001,Aarav Retail,Chennai,Tamil Nadu,South,Consumer,P013,Gel Pen Set,Office Supplies,Writing,1,141.55,0.05,141.55,7.08,134.47,48,86.47,UPI
+ORD1001,2025-09-03,2025-09-04,C013,PixelPoint,Ahmedabad,Gujarat,West,Corporate,P001,Wireless Mouse,Electronics,Accessories,2,799.0,0.1,1598.0,159.8,1438.2,780,658.2,Cash
+ORD1001,2025-09-03,2025-09-07,C013,PixelPoint,Ahmedabad,Gujarat,West,Corporate,P014,Desk Organizer,Office Supplies,Storage,2,499.0,0.1,998.0,99.8,898.2,420,478.2,Cash
+ORD1067,2025-09-16,2025-09-18,C007,BrightPath Office,Bhubaneswar,Odisha,East,Corporate,P004,Smart Watch,Electronics,Wearables,3,3324.05,0.05,9972.15,498.61,9473.54,6600,2873.54,Cash
+ORD1067,2025-09-16,2025-09-18,C007,BrightPath Office,Bhubaneswar,Odisha,East,Corporate,P010,Denim Jeans,Clothing,Apparel,4,1573.95,0.0,6295.8,0.0,6295.8,3120,3175.8,Cash
+ORD1100,2025-09-16,2025-09-19,C011,MetroHub,Ahmedabad,Gujarat,West,Consumer,P003,Laptop Stand,Electronics,Accessories,3,1299.0,0.1,3897.0,389.7,3507.3,2070,1437.3,UPI
+ORD1100,2025-09-16,2025-09-18,C011,MetroHub,Ahmedabad,Gujarat,West,Consumer,P004,Smart Watch,Electronics,Wearables,2,3499.0,0.15,6998.0,1049.7,5948.3,4400,1548.3,UPI
+ORD1100,2025-09-16,2025-09-18,C011,MetroHub,Ahmedabad,Gujarat,West,Consumer,P015,Printer Paper Box,Office Supplies,Paper,4,699.0,0.1,2796.0,279.6,2516.4,1640,876.4,UPI
+ORD1066,2025-09-20,2025-09-23,C011,MetroHub,Kolkata,West Bengal,East,Consumer,P012,Notebook Pack,Office Supplies,Paper,3,261.45,0.0,784.35,0.0,784.35,285,499.35,Credit Card
+ORD1066,2025-09-20,2025-09-23,C011,MetroHub,Kolkata,West Bengal,East,Consumer,P009,Cotton T-Shirt,Clothing,Apparel,2,569.05,0.05,1138.1,56.91,1081.19,520,561.19,Credit Card
+ORD1096,2025-09-28,2025-10-01,C011,MetroHub,Delhi,Delhi,North,Corporate,P001,Wireless Mouse,Electronics,Accessories,4,799.0,0.05,3196.0,159.8,3036.2,1560,1476.2,Credit Card
+ORD1096,2025-09-28,2025-10-02,C011,MetroHub,Delhi,Delhi,North,Corporate,P002,Bluetooth Headphones,Electronics,Audio,4,2098.95,0.15,8395.8,1259.37,7136.43,4480,2656.43,Credit Card
+ORD1044,2025-09-29,2025-09-30,C005,Kavin Enterprises,Kolkata,West Bengal,East,Corporate,P009,Cotton T-Shirt,Clothing,Apparel,3,599.0,0.1,1797.0,179.7,1617.3,780,837.3,Net Banking
+ORD1044,2025-09-29,2025-09-30,C005,Kavin Enterprises,Kolkata,West Bengal,East,Corporate,P010,Denim Jeans,Clothing,Apparel,4,1424.05,0.1,5696.2,569.62,5126.58,3120,2006.58,Net Banking
+ORD1040,2025-09-30,2025-10-03,C003,Meera Stores,Hyderabad,Telangana,South,Corporate,P001,Wireless Mouse,Electronics,Accessories,3,759.05,0.0,2277.15,0.0,2277.15,1170,1107.15,Debit Card
+ORD1040,2025-09-30,2025-10-05,C003,Meera Stores,Hyderabad,Telangana,South,Corporate,P007,Study Desk,Furniture,Desks,2,9448.95,0.0,18897.9,0.0,18897.9,12200,6697.9,Debit Card
+ORD1069,2025-10-04,2025-10-05,C001,Aarav Retail,Pune,Maharashtra,West,Consumer,P009,Cotton T-Shirt,Clothing,Apparel,1,599.0,0.05,599.0,29.95,569.05,260,309.05,UPI
+ORD1069,2025-10-04,2025-10-07,C001,Aarav Retail,Pune,Maharashtra,West,Consumer,P008,Bookshelf,Furniture,Storage,4,5299.0,0.15,21196.0,3179.4,18016.6,13800,4216.6,UPI
+ORD1083,2025-10-07,2025-10-11,C001,Aarav Retail,Chennai,Tamil Nadu,South,Consumer,P015,Printer Paper Box,Office Supplies,Paper,2,699.0,0.05,1398.0,69.9,1328.1,820,508.1,Debit Card
+ORD1149,2025-10-10,2025-10-12,C002,BlueSky Solutions,Delhi,Delhi,North,Small Business,P014,Desk Organizer,Office Supplies,Storage,5,523.95,0.05,2619.75,130.99,2488.76,1050,1438.76,UPI
+ORD1117,2025-10-13,2025-10-16,C014,Sunrise Supplies,Kolkata,West Bengal,East,Consumer,P013,Gel Pen Set,Office Supplies,Writing,2,149.0,0.2,298.0,59.6,238.4,96,142.4,UPI
+ORD1117,2025-10-13,2025-10-17,C014,Sunrise Supplies,Kolkata,West Bengal,East,Consumer,P003,Laptop Stand,Electronics,Accessories,2,1363.95,0.1,2727.9,272.79,2455.11,1380,1075.11,UPI
+ORD1049,2025-10-29,2025-10-31,C001,Aarav Retail,Kolkata,West Bengal,East,Consumer,P004,Smart Watch,Electronics,Wearables,1,3499.0,0.05,3499.0,174.95,3324.05,2200,1124.05,Debit Card
+ORD1093,2025-10-30,2025-11-01,C008,GreenLeaf Mart,Kolkata,West Bengal,East,Consumer,P010,Denim Jeans,Clothing,Apparel,5,1424.05,0.1,7120.25,712.03,6408.22,3900,2508.22,UPI
+ORD1093,2025-10-30,2025-11-03,C008,GreenLeaf Mart,Kolkata,West Bengal,East,Consumer,P014,Desk Organizer,Office Supplies,Storage,4,474.05,0.15,1896.2,284.43,1611.77,840,771.77,UPI
+ORD1077,2025-11-06,2025-11-07,C008,GreenLeaf Mart,Jaipur,Rajasthan,North,Corporate,P001,Wireless Mouse,Electronics,Accessories,5,759.05,0.05,3795.25,189.76,3605.49,1950,1655.49,UPI
+ORD1088,2025-11-20,2025-11-24,C008,GreenLeaf Mart,Kochi,Kerala,South,Consumer,P006,Office Chair,Furniture,Chairs,2,6499.0,0.1,12998.0,1299.8,11698.2,8600,3098.2,UPI
+ORD1146,2025-11-21,2025-11-23,C009,Sapphire Systems,Jaipur,Rajasthan,North,Corporate,P013,Gel Pen Set,Office Supplies,Writing,2,149.0,0.15,298.0,44.7,253.3,96,157.3,UPI
+ORD1146,2025-11-21,2025-11-25,C009,Sapphire Systems,Jaipur,Rajasthan,North,Corporate,P009,Cotton T-Shirt,Clothing,Apparel,5,599.0,0.05,2995.0,149.75,2845.25,1300,1545.25,UPI
+ORD1126,2025-11-28,2025-12-04,C007,BrightPath Office,Delhi,Delhi,North,Corporate,P004,Smart Watch,Electronics,Wearables,5,3324.05,0.05,16620.25,831.01,15789.24,11000,4789.24,Debit Card
+ORD1126,2025-11-28,2025-12-04,C007,BrightPath Office,Delhi,Delhi,North,Corporate,P002,Bluetooth Headphones,Electronics,Audio,4,1899.05,0.05,7596.2,379.81,7216.39,4480,2736.39,Debit Card
+ORD1134,2025-12-05,2025-12-11,C001,Aarav Retail,Jaipur,Rajasthan,North,Small Business,P007,Study Desk,Furniture,Desks,5,8999.0,0.1,44995.0,4499.5,40495.5,30500,9995.5,Debit Card
+ORD1134,2025-12-05,2025-12-11,C001,Aarav Retail,Jaipur,Rajasthan,North,Small Business,P010,Denim Jeans,Clothing,Apparel,5,1573.95,0.0,7869.75,0.0,7869.75,3900,3969.75,Debit Card
+ORD1005,2025-12-16,2025-12-18,C006,UrbanNest,Bengaluru,Karnataka,South,Corporate,P007,Study Desk,Furniture,Desks,1,8999.0,0.15,8999.0,1349.85,7649.15,6100,1549.15,Debit Card
+ORD1005,2025-12-16,2025-12-18,C006,UrbanNest,Bengaluru,Karnataka,South,Corporate,P004,Smart Watch,Electronics,Wearables,5,3673.95,0.1,18369.75,1836.98,16532.77,11000,5532.77,Debit Card
+ORD1063,2025-12-16,2025-12-20,C005,Kavin Enterprises,Kolkata,West Bengal,East,Small Business,P005,USB-C Hub,Electronics,Accessories,2,1678.95,0.05,3357.9,167.9,3190.0,1740,1450.0,Debit Card
+ORD1063,2025-12-16,2025-12-18,C005,Kavin Enterprises,Kolkata,West Bengal,East,Small Business,P004,Smart Watch,Electronics,Wearables,1,3324.05,0.1,3324.05,332.41,2991.64,2200,791.64,Debit Card
+ORD1063,2025-12-16,2025-12-18,C005,Kavin Enterprises,Kolkata,West Bengal,East,Small Business,P014,Desk Organizer,Office Supplies,Storage,4,474.05,0.0,1896.2,0.0,1896.2,840,1056.2,Debit Card
+ORD1132,2025-12-25,2025-12-30,C009,Sapphire Systems,Mumbai,Maharashtra,West,Consumer,P009,Cotton T-Shirt,Clothing,Apparel,2,628.95,0.0,1257.9,0.0,1257.9,520,737.9,UPI
+ORD1132,2025-12-25,2025-12-27,C009,Sapphire Systems,Mumbai,Maharashtra,West,Consumer,P002,Bluetooth Headphones,Electronics,Audio,4,2098.95,0.1,8395.8,839.58,7556.22,4480,3076.22,UPI
+ORD1132,2025-12-25,2025-12-26,C009,Sapphire Systems,Mumbai,Maharashtra,West,Consumer,P013,Gel Pen Set,Office Supplies,Writing,4,156.45,0.05,625.8,31.29,594.51,192,402.51,UPI
+ORD1082,2025-12-27,2026-01-01,C005,Kavin Enterprises,Kolkata,West Bengal,East,Corporate,P012,Notebook Pack,Office Supplies,Paper,1,249.0,0.1,249.0,24.9,224.1,95,129.1,UPI
+ORD1082,2025-12-27,2026-01-02,C005,Kavin Enterprises,Kolkata,West Bengal,East,Corporate,P005,USB-C Hub,Electronics,Accessories,1,1678.95,0.1,1678.95,167.9,1511.05,870,641.05,UPI
+ORD1019,2026-01-03,2026-01-07,C006,UrbanNest,Ahmedabad,Gujarat,West,Corporate,P002,Bluetooth Headphones,Electronics,Audio,3,1899.05,0.0,5697.15,0.0,5697.15,3360,2337.15,Debit Card
+ORD1025,2026-01-06,2026-01-11,C006,UrbanNest,Pune,Maharashtra,West,Consumer,P006,Office Chair,Furniture,Chairs,1,6823.95,0.1,6823.95,682.39,6141.56,4300,1841.56,Cash
+ORD1025,2026-01-06,2026-01-08,C006,UrbanNest,Pune,Maharashtra,West,Consumer,P004,Smart Watch,Electronics,Wearables,1,3499.0,0.05,3499.0,174.95,3324.05,2200,1124.05,Cash
+ORD1025,2026-01-06,2026-01-12,C006,UrbanNest,Pune,Maharashtra,West,Consumer,P008,Bookshelf,Furniture,Storage,2,5299.0,0.05,10598.0,529.9,10068.1,6900,3168.1,Cash
+ORD1097,2026-01-06,2026-01-11,C011,MetroHub,Bhubaneswar,Odisha,East,Consumer,P008,Bookshelf,Furniture,Storage,1,5299.0,0.05,5299.0,264.95,5034.05,3450,1584.05,Net Banking
+ORD1097,2026-01-06,2026-01-12,C011,MetroHub,Bhubaneswar,Odisha,East,Consumer,P010,Denim Jeans,Clothing,Apparel,3,1424.05,0.15,4272.15,640.82,3631.33,2340,1291.33,Net Banking
+ORD1087,2026-01-17,2026-01-18,C011,MetroHub,Ahmedabad,Gujarat,West,Small Business,P005,USB-C Hub,Electronics,Accessories,3,1599.0,0.05,4797.0,239.85,4557.15,2610,1947.15,Net Banking
+ORD1087,2026-01-17,2026-01-21,C011,MetroHub,Ahmedabad,Gujarat,West,Small Business,P008,Bookshelf,Furniture,Storage,3,5034.05,0.15,15102.15,2265.32,12836.83,10350,2486.83,Net Banking
+ORD1127,2026-01-19,2026-01-24,C010,Ananya Collections,Delhi,Delhi,North,Small Business,P007,Study Desk,Furniture,Desks,1,8999.0,0.1,8999.0,899.9,8099.1,6100,1999.1,Credit Card
+ORD1127,2026-01-19,2026-01-20,C010,Ananya Collections,Delhi,Delhi,North,Small Business,P001,Wireless Mouse,Electronics,Accessories,1,838.95,0.05,838.95,41.95,797.0,390,407.0,Credit Card
+ORD1009,2026-01-22,2026-01-23,C015,Nova Retail,Coimbatore,Tamil Nadu,South,Consumer,P006,Office Chair,Furniture,Chairs,2,6499.0,0.0,12998.0,0.0,12998.0,8600,4398.0,UPI
+ORD1009,2026-01-22,2026-01-26,C015,Nova Retail,Coimbatore,Tamil Nadu,South,Consumer,P011,Running Shoes,Clothing,Footwear,4,2659.05,0.0,10636.2,0.0,10636.2,6320,4316.2,UPI
+ORD1115,2026-01-23,2026-01-29,C015,Nova Retail,Delhi,Delhi,North,Corporate,P012,Notebook Pack,Office Supplies,Paper,4,236.55,0.05,946.2,47.31,898.89,380,518.89,Debit Card
+ORD1115,2026-01-23,2026-01-28,C015,Nova Retail,Delhi,Delhi,North,Corporate,P003,Laptop Stand,Electronics,Accessories,2,1299.0,0.15,2598.0,389.7,2208.3,1380,828.3,Debit Card
+ORD1055,2026-02-01,2026-02-07,C009,Sapphire Systems,Coimbatore,Tamil Nadu,South,Corporate,P006,Office Chair,Furniture,Chairs,1,6174.05,0.0,6174.05,0.0,6174.05,4300,1874.05,UPI
+ORD1055,2026-02-01,2026-02-05,C009,Sapphire Systems,Coimbatore,Tamil Nadu,South,Corporate,P004,Smart Watch,Electronics,Wearables,4,3324.05,0.1,13296.2,1329.62,11966.58,8800,3166.58,UPI
+ORD1139,2026-02-02,2026-02-07,C006,UrbanNest,Delhi,Delhi,North,Consumer,P014,Desk Organizer,Office Supplies,Storage,2,523.95,0.05,1047.9,52.4,995.5,420,575.5,UPI
+ORD1139,2026-02-02,2026-02-04,C006,UrbanNest,Delhi,Delhi,North,Consumer,P010,Denim Jeans,Clothing,Apparel,2,1424.05,0.15,2848.1,427.21,2420.89,1560,860.89,UPI
+ORD1139,2026-02-02,2026-02-04,C006,UrbanNest,Delhi,Delhi,North,Consumer,P004,Smart Watch,Electronics,Wearables,3,3499.0,0.0,10497.0,0.0,10497.0,6600,3897.0,UPI
+ORD1147,2026-02-14,2026-02-17,C012,CedarWorks,Kochi,Kerala,South,Small Business,P010,Denim Jeans,Clothing,Apparel,3,1499.0,0.1,4497.0,449.7,4047.3,2340,1707.3,Debit Card
+ORD1111,2026-02-20,2026-02-22,C015,Nova Retail,Jaipur,Rajasthan,North,Consumer,P012,Notebook Pack,Office Supplies,Paper,1,236.55,0.0,236.55,0.0,236.55,95,141.55,Net Banking
+ORD1111,2026-02-20,2026-02-26,C015,Nova Retail,Jaipur,Rajasthan,North,Consumer,P005,USB-C Hub,Electronics,Accessories,2,1599.0,0.1,3198.0,319.8,2878.2,1740,1138.2,Net Banking
+ORD1031,2026-02-22,2026-02-27,C006,UrbanNest,Kochi,Kerala,South,Corporate,P002,Bluetooth Headphones,Electronics,Audio,1,2098.95,0.1,2098.95,209.89,1889.06,1120,769.06,Credit Card
+ORD1031,2026-02-22,2026-02-25,C006,UrbanNest,Kochi,Kerala,South,Corporate,P004,Smart Watch,Electronics,Wearables,1,3499.0,0.15,3499.0,524.85,2974.15,2200,774.15,Credit Card
+ORD1031,2026-02-22,2026-02-23,C006,UrbanNest,Kochi,Kerala,South,Corporate,P001,Wireless Mouse,Electronics,Accessories,2,799.0,0.15,1598.0,239.7,1358.3,780,578.3,Credit Card
+ORD1047,2026-02-22,2026-02-24,C001,Aarav Retail,Jaipur,Rajasthan,North,Consumer,P001,Wireless Mouse,Electronics,Accessories,1,799.0,0.1,799.0,79.9,719.1,390,329.1,Debit Card
+ORD1116,2026-02-22,2026-02-25,C009,Sapphire Systems,Delhi,Delhi,North,Consumer,P015,Printer Paper Box,Office Supplies,Paper,3,699.0,0.0,2097.0,0.0,2097.0,1230,867.0,UPI
+ORD1116,2026-02-22,2026-02-28,C009,Sapphire Systems,Delhi,Delhi,North,Consumer,P011,Running Shoes,Clothing,Footwear,2,2659.05,0.0,5318.1,0.0,5318.1,3160,2158.1,UPI
+ORD1106,2026-02-23,2026-02-25,C013,PixelPoint,Bengaluru,Karnataka,South,Consumer,P004,Smart Watch,Electronics,Wearables,1,3499.0,0.0,3499.0,0.0,3499.0,2200,1299.0,Credit Card
+ORD1106,2026-02-23,2026-02-24,C013,PixelPoint,Bengaluru,Karnataka,South,Consumer,P013,Gel Pen Set,Office Supplies,Writing,2,156.45,0.1,312.9,31.29,281.61,96,185.61,Credit Card
+ORD1016,2026-03-01,2026-03-03,C008,GreenLeaf Mart,Ahmedabad,Gujarat,West,Consumer,P004,Smart Watch,Electronics,Wearables,3,3499.0,0.0,10497.0,0.0,10497.0,6600,3897.0,Cash
+ORD1016,2026-03-01,2026-03-02,C008,GreenLeaf Mart,Ahmedabad,Gujarat,West,Consumer,P002,Bluetooth Headphones,Electronics,Audio,3,1899.05,0.1,5697.15,569.72,5127.43,3360,1767.43,Cash
+ORD1016,2026-03-01,2026-03-07,C008,GreenLeaf Mart,Ahmedabad,Gujarat,West,Consumer,P007,Study Desk,Furniture,Desks,4,8999.0,0.0,35996.0,0.0,35996.0,24400,11596.0,Cash
+ORD1122,2026-03-05,2026-03-07,C006,UrbanNest,Jaipur,Rajasthan,North,Consumer,P006,Office Chair,Furniture,Chairs,1,6823.95,0.0,6823.95,0.0,6823.95,4300,2523.95,UPI
+ORD1109,2026-03-08,2026-03-13,C005,Kavin Enterprises,Ahmedabad,Gujarat,West,Consumer,P012,Notebook Pack,Office Supplies,Paper,4,261.45,0.15,1045.8,156.87,888.93,380,508.93,Credit Card
+ORD1150,2026-03-08,2026-03-10,C002,BlueSky Solutions,Jaipur,Rajasthan,North,Small Business,P010,Denim Jeans,Clothing,Apparel,2,1499.0,0.1,2998.0,299.8,2698.2,1560,1138.2,Credit Card
+ORD1150,2026-03-08,2026-03-11,C002,BlueSky Solutions,Jaipur,Rajasthan,North,Small Business,P015,Printer Paper Box,Office Supplies,Paper,3,733.95,0.15,2201.85,330.28,1871.57,1230,641.57,Credit Card
+ORD1150,2026-03-08,2026-03-09,C002,BlueSky Solutions,Jaipur,Rajasthan,North,Small Business,P011,Running Shoes,Clothing,Footwear,1,2938.95,0.05,2938.95,146.95,2792.0,1580,1212.0,Credit Card
+ORD1038,2026-03-20,2026-03-26,C004,Northstar Traders,Bengaluru,Karnataka,South,Corporate,P015,Printer Paper Box,Office Supplies,Paper,2,699.0,0.2,1398.0,279.6,1118.4,820,298.4,Debit Card
+ORD1038,2026-03-20,2026-03-22,C004,Northstar Traders,Bengaluru,Karnataka,South,Corporate,P004,Smart Watch,Electronics,Wearables,3,3673.95,0.05,11021.85,551.09,10470.76,6600,3870.76,Debit Card
+ORD1105,2026-04-01,2026-04-04,C003,Meera Stores,Coimbatore,Tamil Nadu,South,Consumer,P006,Office Chair,Furniture,Chairs,2,6499.0,0.1,12998.0,1299.8,11698.2,8600,3098.2,Credit Card
+ORD1105,2026-04-01,2026-04-06,C003,Meera Stores,Coimbatore,Tamil Nadu,South,Consumer,P009,Cotton T-Shirt,Clothing,Apparel,3,599.0,0.1,1797.0,179.7,1617.3,780,837.3,Credit Card
+ORD1130,2026-04-05,2026-04-10,C008,GreenLeaf Mart,Hyderabad,Telangana,South,Small Business,P001,Wireless Mouse,Electronics,Accessories,2,838.95,0.1,1677.9,167.79,1510.11,780,730.11,UPI
+ORD1130,2026-04-05,2026-04-11,C008,GreenLeaf Mart,Hyderabad,Telangana,South,Small Business,P010,Denim Jeans,Clothing,Apparel,1,1499.0,0.1,1499.0,149.9,1349.1,780,569.1,UPI
+ORD1061,2026-05-01,2026-05-07,C006,UrbanNest,Bengaluru,Karnataka,South,Corporate,P015,Printer Paper Box,Office Supplies,Paper,4,733.95,0.0,2935.8,0.0,2935.8,1640,1295.8,Debit Card
+ORD1058,2026-05-05,2026-05-09,C002,BlueSky Solutions,Chennai,Tamil Nadu,South,Consumer,P014,Desk Organizer,Office Supplies,Storage,3,474.05,0.1,1422.15,142.22,1279.93,630,649.93,Cash
+ORD1131,2026-05-14,2026-05-19,C003,Meera Stores,Chennai,Tamil Nadu,South,Small Business,P006,Office Chair,Furniture,Chairs,2,6174.05,0.05,12348.1,617.41,11730.69,8600,3130.69,Debit Card
+ORD1131,2026-05-14,2026-05-19,C003,Meera Stores,Chennai,Tamil Nadu,South,Small Business,P014,Desk Organizer,Office Supplies,Storage,4,523.95,0.05,2095.8,104.79,1991.01,840,1151.01,Debit Card
+ORD1101,2026-05-20,2026-05-26,C007,BrightPath Office,Coimbatore,Tamil Nadu,South,Consumer,P009,Cotton T-Shirt,Clothing,Apparel,1,628.95,0.1,628.95,62.9,566.05,260,306.05,UPI
+ORD1101,2026-05-20,2026-05-22,C007,BrightPath Office,Coimbatore,Tamil Nadu,South,Consumer,P012,Notebook Pack,Office Supplies,Paper,3,261.45,0.1,784.35,78.44,705.91,285,420.91,UPI
+ORD1051,2026-05-21,2026-05-23,C002,BlueSky Solutions,Kolkata,West Bengal,East,Consumer,P010,Denim Jeans,Clothing,Apparel,4,1499.0,0.15,5996.0,899.4,5096.6,3120,1976.6,UPI
+ORD1051,2026-05-21,2026-05-22,C002,BlueSky Solutions,Kolkata,West Bengal,East,Consumer,P006,Office Chair,Furniture,Chairs,2,6499.0,0.0,12998.0,0.0,12998.0,8600,4398.0,UPI
+ORD1013,2026-05-26,2026-06-01,C001,Aarav Retail,Hyderabad,Telangana,South,Consumer,P008,Bookshelf,Furniture,Storage,1,5299.0,0.1,5299.0,529.9,4769.1,3450,1319.1,Net Banking
+ORD1013,2026-05-26,2026-05-28,C001,Aarav Retail,Hyderabad,Telangana,South,Consumer,P005,USB-C Hub,Electronics,Accessories,3,1599.0,0.15,4797.0,719.55,4077.45,2610,1467.45,Net Banking
+ORD1145,2026-05-26,2026-06-01,C006,UrbanNest,Jaipur,Rajasthan,North,Corporate,P006,Office Chair,Furniture,Chairs,3,6499.0,0.1,19497.0,1949.7,17547.3,12900,4647.3,UPI
+ORD1145,2026-05-26,2026-05-27,C006,UrbanNest,Jaipur,Rajasthan,North,Corporate,P005,USB-C Hub,Electronics,Accessories,2,1678.95,0.0,3357.9,0.0,3357.9,1740,1617.9,UPI
+ORD1099,2026-05-27,2026-05-29,C001,Aarav Retail,Bhubaneswar,Odisha,East,Corporate,P007,Study Desk,Furniture,Desks,3,9448.95,0.0,28346.85,0.0,28346.85,18300,10046.85,Cash
+ORD1099,2026-05-27,2026-06-01,C001,Aarav Retail,Bhubaneswar,Odisha,East,Corporate,P015,Printer Paper Box,Office Supplies,Paper,2,733.95,0.1,1467.9,146.79,1321.11,820,501.11,Cash
+ORD1099,2026-05-27,2026-05-28,C001,Aarav Retail,Bhubaneswar,Odisha,East,Corporate,P002,Bluetooth Headphones,Electronics,Audio,4,1899.05,0.0,7596.2,0.0,7596.2,4480,3116.2,Cash
+ORD1098,2026-05-29,2026-06-04,C010,Ananya Collections,Ahmedabad,Gujarat,West,Consumer,P012,Notebook Pack,Office Supplies,Paper,3,249.0,0.15,747.0,112.05,634.95,285,349.95,UPI
+ORD1098,2026-05-29,2026-06-01,C010,Ananya Collections,Ahmedabad,Gujarat,West,Consumer,P007,Study Desk,Furniture,Desks,2,8999.0,0.1,17998.0,1799.8,16198.2,12200,3998.2,UPI
+ORD1098,2026-05-29,2026-06-02,C010,Ananya Collections,Ahmedabad,Gujarat,West,Consumer,P003,Laptop Stand,Electronics,Accessories,2,1299.0,0.0,2598.0,0.0,2598.0,1380,1218.0,UPI
+ORD1128,2026-06-09,2026-06-13,C015,Nova Retail,Kolkata,West Bengal,East,Consumer,P003,Laptop Stand,Electronics,Accessories,3,1299.0,0.05,3897.0,194.85,3702.15,2070,1632.15,Net Banking
+ORD1128,2026-06-09,2026-06-12,C015,Nova Retail,Kolkata,West Bengal,East,Consumer,P014,Desk Organizer,Office Supplies,Storage,2,499.0,0.0,998.0,0.0,998.0,420,578.0,Net Banking
+ORD1089,2026-06-14,2026-06-16,C013,PixelPoint,Kochi,Kerala,South,Small Business,P005,USB-C Hub,Electronics,Accessories,4,1678.95,0.2,6715.8,1343.16,5372.64,3480,1892.64,Net Banking
+ORD1089,2026-06-14,2026-06-17,C013,PixelPoint,Kochi,Kerala,South,Small Business,P006,Office Chair,Furniture,Chairs,3,6499.0,0.05,19497.0,974.85,18522.15,12900,5622.15,Net Banking
+ORD1026,2026-06-23,2026-06-26,C009,Sapphire Systems,Kochi,Kerala,South,Corporate,P010,Denim Jeans,Clothing,Apparel,1,1424.05,0.1,1424.05,142.41,1281.64,780,501.64,UPI
+ORD1026,2026-06-23,2026-06-28,C009,Sapphire Systems,Kochi,Kerala,South,Corporate,P003,Laptop Stand,Electronics,Accessories,1,1299.0,0.1,1299.0,129.9,1169.1,690,479.1,UPI
+ORD1026,2026-06-23,2026-06-28,C009,Sapphire Systems,Kochi,Kerala,South,Corporate,P004,Smart Watch,Electronics,Wearables,3,3499.0,0.05,10497.0,524.85,9972.15,6600,3372.15,UPI
+ORD1108,2026-06-28,2026-07-02,C002,BlueSky Solutions,Coimbatore,Tamil Nadu,South,Consumer,P004,Smart Watch,Electronics,Wearables,4,3499.0,0.05,13996.0,699.8,13296.2,8800,4496.2,Cash
+ORD1108,2026-06-28,2026-07-04,C002,BlueSky Solutions,Coimbatore,Tamil Nadu,South,Consumer,P011,Running Shoes,Clothing,Footwear,2,2799.0,0.0,5598.0,0.0,5598.0,3160,2438.0,Cash
+ORD1076,2026-06-29,2026-07-04,C005,Kavin Enterprises,Bhubaneswar,Odisha,East,Corporate,P007,Study Desk,Furniture,Desks,2,8999.0,0.2,17998.0,3599.6,14398.4,12200,2198.4,UPI
+ORD1039,2026-07-05,2026-07-10,C013,PixelPoint,Coimbatore,Tamil Nadu,South,Consumer,P003,Laptop Stand,Electronics,Accessories,4,1363.95,0.05,5455.8,272.79,5183.01,2760,2423.01,Cash
+ORD1125,2026-07-14,2026-07-15,C007,BrightPath Office,Kochi,Kerala,South,Consumer,P001,Wireless Mouse,Electronics,Accessories,3,799.0,0.1,2397.0,239.7,2157.3,1170,987.3,Credit Card
+ORD1125,2026-07-14,2026-07-15,C007,BrightPath Office,Kochi,Kerala,South,Consumer,P007,Study Desk,Furniture,Desks,1,8999.0,0.15,8999.0,1349.85,7649.15,6100,1549.15,Credit Card
+ORD1004,2026-07-18,2026-07-23,C002,BlueSky Solutions,Pune,Maharashtra,West,Small Business,P003,Laptop Stand,Electronics,Accessories,2,1234.05,0.0,2468.1,0.0,2468.1,1380,1088.1,UPI
+ORD1004,2026-07-18,2026-07-24,C002,BlueSky Solutions,Pune,Maharashtra,West,Small Business,P015,Printer Paper Box,Office Supplies,Paper,2,664.05,0.05,1328.1,66.41,1261.69,820,441.69,UPI
+ORD1043,2026-07-24,2026-07-25,C014,Sunrise Supplies,Kolkata,West Bengal,East,Consumer,P005,USB-C Hub,Electronics,Accessories,4,1599.0,0.1,6396.0,639.6,5756.4,3480,2276.4,Credit Card
+ORD1072,2026-07-24,2026-07-28,C012,CedarWorks,Coimbatore,Tamil Nadu,South,Corporate,P011,Running Shoes,Clothing,Footwear,4,2799.0,0.1,11196.0,1119.6,10076.4,6320,3756.4,UPI
+ORD1140,2026-08-01,2026-08-05,C012,CedarWorks,Mumbai,Maharashtra,West,Small Business,P005,USB-C Hub,Electronics,Accessories,1,1519.05,0.1,1519.05,151.91,1367.14,870,497.14,Debit Card
+ORD1140,2026-08-01,2026-08-07,C012,CedarWorks,Mumbai,Maharashtra,West,Small Business,P010,Denim Jeans,Clothing,Apparel,1,1499.0,0.05,1499.0,74.95,1424.05,780,644.05,Debit Card
+ORD1012,2026-08-02,2026-08-05,C008,GreenLeaf Mart,Bhubaneswar,Odisha,East,Consumer,P015,Printer Paper Box,Office Supplies,Paper,1,664.05,0.1,664.05,66.41,597.64,410,187.64,Debit Card
+ORD1012,2026-08-02,2026-08-07,C008,GreenLeaf Mart,Bhubaneswar,Odisha,East,Consumer,P009,Cotton T-Shirt,Clothing,Apparel,3,599.0,0.0,1797.0,0.0,1797.0,780,1017.0,Debit Card
+ORD1119,2026-08-08,2026-08-11,C004,Northstar Traders,Hyderabad,Telangana,South,Corporate,P013,Gel Pen Set,Office Supplies,Writing,2,149.0,0.15,298.0,44.7,253.3,96,157.3,Credit Card
+ORD1119,2026-08-08,2026-08-14,C004,Northstar Traders,Hyderabad,Telangana,South,Corporate,P004,Smart Watch,Electronics,Wearables,1,3673.95,0.15,3673.95,551.09,3122.86,2200,922.86,Credit Card
+ORD1084,2026-08-18,2026-08-20,C011,MetroHub,Delhi,Delhi,North,Corporate,P007,Study Desk,Furniture,Desks,1,8999.0,0.0,8999.0,0.0,8999.0,6100,2899.0,Cash
+ORD1084,2026-08-18,2026-08-24,C011,MetroHub,Delhi,Delhi,North,Corporate,P014,Desk Organizer,Office Supplies,Storage,1,499.0,0.05,499.0,24.95,474.05,210,264.05,Cash
+ORD1110,2026-08-18,2026-08-19,C005,Kavin Enterprises,Bengaluru,Karnataka,South,Corporate,P005,USB-C Hub,Electronics,Accessories,2,1519.05,0.0,3038.1,0.0,3038.1,1740,1298.1,Net Banking
+ORD1110,2026-08-18,2026-08-24,C005,Kavin Enterprises,Bengaluru,Karnataka,South,Corporate,P014,Desk Organizer,Office Supplies,Storage,2,499.0,0.1,998.0,99.8,898.2,420,478.2,Net Banking
+ORD1056,2026-08-23,2026-08-24,C013,PixelPoint,Bengaluru,Karnataka,South,Corporate,P010,Denim Jeans,Clothing,Apparel,2,1573.95,0.0,3147.9,0.0,3147.9,1560,1587.9,UPI
+ORD1056,2026-08-23,2026-08-29,C013,PixelPoint,Bengaluru,Karnataka,South,Corporate,P009,Cotton T-Shirt,Clothing,Apparel,1,599.0,0.15,599.0,89.85,509.15,260,249.15,UPI
+ORD1133,2026-08-26,2026-08-27,C007,BrightPath Office,Bhubaneswar,Odisha,East,Consumer,P009,Cotton T-Shirt,Clothing,Apparel,1,599.0,0.0,599.0,0.0,599.0,260,339.0,Credit Card
+ORD1133,2026-08-26,2026-08-27,C007,BrightPath Office,Bhubaneswar,Odisha,East,Consumer,P013,Gel Pen Set,Office Supplies,Writing,2,149.0,0.1,298.0,29.8,268.2,96,172.2,Credit Card
+ORD1133,2026-08-26,2026-08-28,C007,BrightPath Office,Bhubaneswar,Odisha,East,Consumer,P003,Laptop Stand,Electronics,Accessories,3,1299.0,0.05,3897.0,194.85,3702.15,2070,1632.15,Credit Card
+ORD1046,2026-08-29,2026-09-01,C011,MetroHub,Mumbai,Maharashtra,West,Small Business,P011,Running Shoes,Clothing,Footwear,4,2799.0,0.05,11196.0,559.8,10636.2,6320,4316.2,UPI
+ORD1075,2026-08-30,2026-09-01,C015,Nova Retail,Pune,Maharashtra,West,Corporate,P001,Wireless Mouse,Electronics,Accessories,1,838.95,0.05,838.95,41.95,797.0,390,407.0,UPI
+ORD1075,2026-08-30,2026-09-04,C015,Nova Retail,Pune,Maharashtra,West,Corporate,P013,Gel Pen Set,Office Supplies,Writing,2,141.55,0.05,283.1,14.16,268.94,96,172.94,UPI
+ORD1141,2026-09-03,2026-09-09,C005,Kavin Enterprises,Chennai,Tamil Nadu,South,Consumer,P013,Gel Pen Set,Office Supplies,Writing,3,141.55,0.0,424.65,0.0,424.65,144,280.65,Debit Card
+ORD1141,2026-09-03,2026-09-09,C005,Kavin Enterprises,Chennai,Tamil Nadu,South,Consumer,P004,Smart Watch,Electronics,Wearables,4,3673.95,0.15,14695.8,2204.37,12491.43,8800,3691.43,Debit Card
+ORD1123,2026-09-04,2026-09-09,C002,BlueSky Solutions,Chennai,Tamil Nadu,South,Consumer,P004,Smart Watch,Electronics,Wearables,2,3673.95,0.0,7347.9,0.0,7347.9,4400,2947.9,Credit Card
+ORD1123,2026-09-04,2026-09-05,C002,BlueSky Solutions,Chennai,Tamil Nadu,South,Consumer,P013,Gel Pen Set,Office Supplies,Writing,4,149.0,0.05,596.0,29.8,566.2,192,374.2,Credit Card
+ORD1032,2026-09-18,2026-09-23,C006,UrbanNest,Hyderabad,Telangana,South,Small Business,P009,Cotton T-Shirt,Clothing,Apparel,2,628.95,0.0,1257.9,0.0,1257.9,520,737.9,UPI
+ORD1032,2026-09-18,2026-09-20,C006,UrbanNest,Hyderabad,Telangana,South,Small Business,P008,Bookshelf,Furniture,Storage,4,5034.05,0.15,20136.2,3020.43,17115.77,13800,3315.77,UPI
+ORD1078,2026-09-21,2026-09-25,C003,Meera Stores,Kochi,Kerala,South,Corporate,P005,USB-C Hub,Electronics,Accessories,1,1599.0,0.0,1599.0,0.0,1599.0,870,729.0,Debit Card
+ORD1078,2026-09-21,2026-09-25,C003,Meera Stores,Kochi,Kerala,South,Corporate,P012,Notebook Pack,Office Supplies,Paper,2,249.0,0.05,498.0,24.9,473.1,190,283.1,Debit Card
+ORD1062,2026-09-25,2026-09-29,C010,Ananya Collections,Bengaluru,Karnataka,South,Consumer,P014,Desk Organizer,Office Supplies,Storage,1,474.05,0.05,474.05,23.7,450.35,210,240.35,UPI
+ORD1062,2026-09-25,2026-09-27,C010,Ananya Collections,Bengaluru,Karnataka,South,Consumer,P005,USB-C Hub,Electronics,Accessories,2,1519.05,0.1,3038.1,303.81,2734.29,1740,994.29,UPI
+ORD1003,2026-09-27,2026-09-28,C001,Aarav Retail,Pune,Maharashtra,West,Consumer,P011,Running Shoes,Clothing,Footwear,2,2799.0,0.1,5598.0,559.8,5038.2,3160,1878.2,Net Banking
+ORD1003,2026-09-27,2026-09-29,C001,Aarav Retail,Pune,Maharashtra,West,Consumer,P001,Wireless Mouse,Electronics,Accessories,1,759.05,0.15,759.05,113.86,645.19,390,255.19,Net Banking
+ORD1135,2026-09-27,2026-09-28,C013,PixelPoint,Coimbatore,Tamil Nadu,South,Consumer,P007,Study Desk,Furniture,Desks,2,8999.0,0.0,17998.0,0.0,17998.0,12200,5798.0,UPI
+ORD1135,2026-09-27,2026-10-03,C013,PixelPoint,Coimbatore,Tamil Nadu,South,Consumer,P015,Printer Paper Box,Office Supplies,Paper,1,664.05,0.05,664.05,33.2,630.85,410,220.85,UPI
+ORD1007,2026-10-09,2026-10-14,C004,Northstar Traders,Bengaluru,Karnataka,South,Consumer,P002,Bluetooth Headphones,Electronics,Audio,4,2098.95,0.05,8395.8,419.79,7976.01,4480,3496.01,UPI
+ORD1007,2026-10-09,2026-10-12,C004,Northstar Traders,Bengaluru,Karnataka,South,Consumer,P008,Bookshelf,Furniture,Storage,5,5034.05,0.1,25170.25,2517.03,22653.22,17250,5403.22,UPI
+ORD1041,2026-10-21,2026-10-27,C005,Kavin Enterprises,Pune,Maharashtra,West,Corporate,P012,Notebook Pack,Office Supplies,Paper,5,261.45,0.0,1307.25,0.0,1307.25,475,832.25,UPI
+ORD1041,2026-10-21,2026-10-27,C005,Kavin Enterprises,Pune,Maharashtra,West,Corporate,P007,Study Desk,Furniture,Desks,5,9448.95,0.1,47244.75,4724.48,42520.27,30500,12020.27,UPI
+ORD1143,2026-10-21,2026-10-24,C003,Meera Stores,Bhubaneswar,Odisha,East,Small Business,P002,Bluetooth Headphones,Electronics,Audio,2,1999.0,0.1,3998.0,399.8,3598.2,2240,1358.2,Cash
+ORD1143,2026-10-21,2026-10-23,C003,Meera Stores,Bhubaneswar,Odisha,East,Small Business,P001,Wireless Mouse,Electronics,Accessories,5,759.05,0.0,3795.25,0.0,3795.25,1950,1845.25,Cash
+ORD1143,2026-10-21,2026-10-22,C003,Meera Stores,Bhubaneswar,Odisha,East,Small Business,P010,Denim Jeans,Clothing,Apparel,1,1573.95,0.1,1573.95,157.4,1416.55,780,636.55,Cash
+ORD1114,2026-10-26,2026-10-30,C010,Ananya Collections,Delhi,Delhi,North,Consumer,P003,Laptop Stand,Electronics,Accessories,5,1234.05,0.0,6170.25,0.0,6170.25,3450,2720.25,Debit Card
+ORD1114,2026-10-26,2026-10-29,C010,Ananya Collections,Delhi,Delhi,North,Consumer,P005,USB-C Hub,Electronics,Accessories,2,1678.95,0.1,3357.9,335.79,3022.11,1740,1282.11,Debit Card
+ORD1018,2026-10-31,2026-11-05,C010,Ananya Collections,Kolkata,West Bengal,East,Consumer,P010,Denim Jeans,Clothing,Apparel,4,1499.0,0.15,5996.0,899.4,5096.6,3120,1976.6,UPI
+ORD1018,2026-10-31,2026-11-05,C010,Ananya Collections,Kolkata,West Bengal,East,Consumer,P003,Laptop Stand,Electronics,Accessories,4,1363.95,0.05,5455.8,272.79,5183.01,2760,2423.01,UPI
+ORD1018,2026-10-31,2026-11-05,C010,Ananya Collections,Kolkata,West Bengal,East,Consumer,P001,Wireless Mouse,Electronics,Accessories,1,799.0,0.2,799.0,159.8,639.2,390,249.2,UPI
+ORD1129,2026-10-31,2026-11-01,C007,BrightPath Office,Mumbai,Maharashtra,West,Consumer,P011,Running Shoes,Clothing,Footwear,2,2799.0,0.2,5598.0,1119.6,4478.4,3160,1318.4,UPI
+ORD1129,2026-10-31,2026-11-01,C007,BrightPath Office,Mumbai,Maharashtra,West,Consumer,P003,Laptop Stand,Electronics,Accessories,5,1299.0,0.05,6495.0,324.75,6170.25,3450,2720.25,UPI
+ORD1129,2026-10-31,2026-11-01,C007,BrightPath Office,Mumbai,Maharashtra,West,Consumer,P005,USB-C Hub,Electronics,Accessories,4,1519.05,0.0,6076.2,0.0,6076.2,3480,2596.2,UPI
